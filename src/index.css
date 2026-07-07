@@ -1,16 +1,16 @@
 /* ============================================================
-   mikezino.com — global tokens & base
-   Direction: "Product" — a committed dark developer-product world.
+   mikezino.com - global tokens & base
+   Direction: "Product" - a committed dark developer-product world.
    Single theme by design.
    ============================================================ */
 
 :root {
-  /* fonts (system stacks — no webfont CDN, no silent fallback) */
+  /* fonts (system stacks - no webfont CDN, no silent fallback) */
   --font-grotesk: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
   --font-system: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-mono: ui-monospace, "SF Mono", "Cascadia Code", "Roboto Mono", Menlo, Consolas, monospace;
 
-  /* surfaces & ink — slate-blue biased neutrals, not pure grey */
+  /* surfaces & ink - slate-blue biased neutrals, not pure grey */
   --bg: #0d1117;
   --surface: #161b22;
   --raised: #1c232d;

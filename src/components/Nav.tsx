@@ -20,7 +20,7 @@ export default function Nav() {
   return (
     <header className={`${styles.nav} ${scrolled ? styles.scrolled : ''}`}>
       <div className={`container ${styles.inner}`}>
-        <a href="#top" className={styles.brand} aria-label="Michael Zinoviev — home">
+        <a href="#top" className={styles.brand} aria-label="Michael Zinoviev - home">
           <span className={styles.mark}>MZ</span>
           <span className={styles.name}>Michael Zinoviev</span>
         </a>

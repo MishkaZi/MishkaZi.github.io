@@ -8,7 +8,7 @@ export default function Stack() {
         <div className={styles.about}>
           <p className="eyebrow">Approach</p>
           <h2 className={styles.h2}>
-            I like the boring parts — the ones that keep software running after launch.
+            I like the boring parts - the ones that keep software running after launch.
           </h2>
           <p className={styles.body}>
             I'm a full-stack developer at <b>Hitsearch</b>, where I build AI content tooling
@@ -22,7 +22,7 @@ export default function Stack() {
               "Gets the job done no matter the obstacles… progressed far beyond the course content
               independently. An asset in every workspace."
             </blockquote>
-            <figcaption>— Simon Key, instructor</figcaption>
+            <figcaption>- Simon Key, instructor</figcaption>
           </figure>
         </div>
 

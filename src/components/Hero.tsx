@@ -17,7 +17,7 @@ export default function Hero() {
           <h1 className={styles.headline}>I build software that stays online.</h1>
           <p className={styles.lead}>
             AI content tools, multi-client <b>SEO platforms</b> at Hitsearch, and{' '}
-            <b>Full Coverage</b> — my own live SaaS. From PHP and Laravel to Next.js,
+            <b>Full Coverage</b> - my own live SaaS. From PHP and Laravel to Next.js,
             from job queues to payments.
           </p>
           <div className={styles.cta}>
@@ -33,7 +33,7 @@ export default function Hero() {
           </div>
         </div>
 
-        <figure className={styles.card} aria-label="Full Coverage — live product preview">
+        <figure className={styles.card} aria-label="Full Coverage - live product preview">
           <div className={styles.bar}>
             <span /><span /><span />
             <span className={styles.url}>fullcoverage.app</span>

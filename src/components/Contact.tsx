@@ -14,7 +14,7 @@ export default function Contact() {
         <p className={styles.sub}>
           Open to interesting projects and collaborations. The fastest way to reach me is email.
         </p>
-        <a className={styles.email} href="mailto:mike@hitsearch.biz">mike@hitsearch.biz</a>
+        <a className={styles.email} href="mailto:mikezinodev@gmail.com">mikezinodev@gmail.com</a>
         <div className={styles.socials}>
           {socials.map((s) => (
             <a key={s.url} href={s.url} target="_blank" rel="noreferrer">{s.label} ↗</a>

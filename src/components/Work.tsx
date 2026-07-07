@@ -91,7 +91,7 @@ export default function Work() {
         </div>
 
         <p className={styles.footnote}>
-          Some projects are client or commercial work — described in full, but the code stays private.
+          Some projects are client or commercial work - described in full, but the code stays private.
           More on <a href="https://github.com/MishkaZi" target="_blank" rel="noreferrer">GitHub ↗</a>.
         </p>
       </div>
