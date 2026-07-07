@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import Logo from './Logo'
 import styles from './Nav.module.css'
 
 const links = [
@@ -21,7 +22,7 @@ export default function Nav() {
     <header className={`${styles.nav} ${scrolled ? styles.scrolled : ''}`}>
       <div className={`container ${styles.inner}`}>
         <a href="#top" className={styles.brand} aria-label="Michael Zinoviev - home">
-          <span className={styles.mark}>MZ</span>
+          <Logo size={28} />
           <span className={styles.name}>Michael Zinoviev</span>
         </a>
         <nav className={styles.links} aria-label="Primary">
