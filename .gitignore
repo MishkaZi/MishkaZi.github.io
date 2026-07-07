@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.vite
+*.tsbuildinfo
+
+# private / local-only material — never commit to the public repo
+docs/_linkedin-export.html

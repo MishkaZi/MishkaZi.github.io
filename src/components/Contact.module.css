@@ -1,0 +1,50 @@
+.contact {
+  scroll-margin-top: 72px;
+  border-top: 1px solid var(--line);
+  text-align: center;
+}
+.inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.h2 {
+  font-family: var(--font-grotesk);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  font-size: clamp(28px, 5vw, 46px);
+  margin: 14px 0 0;
+}
+.sub {
+  margin: 16px 0 0;
+  color: var(--muted);
+  font-size: 16px;
+  max-width: 46ch;
+}
+.email {
+  display: inline-block;
+  margin: 28px 0 0;
+  font-family: var(--font-grotesk);
+  font-weight: 700;
+  font-size: clamp(20px, 3vw, 30px);
+  letter-spacing: -0.01em;
+  color: var(--text);
+  text-decoration: none;
+  padding-bottom: 4px;
+  background: linear-gradient(var(--blue), var(--blue)) left bottom / 0% 2px no-repeat;
+  transition: background-size 0.25s ease, color 0.15s ease;
+}
+.email:hover { color: var(--blue); background-size: 100% 2px; }
+
+.socials {
+  margin-top: 28px;
+  display: flex;
+  gap: 20px;
+}
+.socials a {
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  color: var(--muted);
+  text-decoration: none;
+}
+.socials a:hover { color: var(--text); }
