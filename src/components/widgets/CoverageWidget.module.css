@@ -1,0 +1,47 @@
+.widget {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+}
+.rows { display: grid; gap: 9px; }
+.row {
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: 10px;
+  align-items: center;
+}
+.label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--muted);
+}
+.track {
+  height: 7px;
+  border-radius: 4px;
+  background: #0e1319;
+  overflow: hidden;
+}
+.fill {
+  display: block;
+  height: 100%;
+  width: var(--from);
+  border-radius: 4px;
+  background: linear-gradient(90deg, var(--blue-dim), var(--blue));
+  animation: swap 3.6s ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+}
+@keyframes swap {
+  0%, 15% { width: var(--from); }
+  50%, 65% { width: var(--to); }
+  100% { width: var(--from); }
+}
+.caption {
+  margin: 12px 0 0;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--faint);
+}
+@media (prefers-reduced-motion: reduce) {
+  .fill { animation: none; width: var(--to); }
+}

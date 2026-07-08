@@ -1,0 +1,83 @@
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: clamp(20px, 2.6vw, 26px);
+  transition: border-color 0.18s ease;
+}
+.card.active {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--blue) 40%, transparent);
+}
+
+.head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+.title {
+  font-family: var(--font-grotesk);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  font-size: 19px;
+  line-height: 1.25;
+  margin: 0;
+  max-width: 26ch;
+}
+.majorBadge {
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--violet);
+  border: 1px solid color-mix(in srgb, var(--violet) 45%, var(--line));
+  border-radius: 999px;
+  padding: 3px 9px;
+  white-space: nowrap;
+}
+.strapline {
+  margin: 8px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.widgetSlot { margin: 18px 0 0; }
+
+.blurb {
+  margin: 16px 0 0;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--text);
+  opacity: 0.85;
+}
+
+.proof {
+  margin: 16px 0 0;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--faint);
+  line-height: 1.6;
+}
+
+.explore {
+  margin-top: 18px;
+  width: 100%;
+  font-family: var(--font-system);
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 10px 14px;
+  border-radius: 9px;
+  border: 1px solid var(--line-bright);
+  background: var(--raised);
+  color: var(--text);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.explore:hover { border-color: var(--faint); }
+.card.active .explore {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: var(--blue-ink);
+}

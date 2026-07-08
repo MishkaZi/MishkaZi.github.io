@@ -1,0 +1,172 @@
+.experience { scroll-margin-top: 72px; }
+
+.layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: clamp(28px, 5vw, 48px);
+  align-items: start;
+}
+
+/* rail */
+.rail {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.rail::before {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 12px;
+  bottom: 12px;
+  width: 1px;
+  background: var(--line);
+}
+.railItem {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 10px 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+.railItem:hover { background: var(--surface); }
+.railDot {
+  flex-shrink: 0;
+  margin-top: 4px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--raised);
+  border: 1px solid var(--line-bright);
+  z-index: 1;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.railActive .railDot { background: var(--blue); border-color: var(--blue); }
+.railText { display: flex; flex-direction: column; gap: 3px; }
+.railCompany {
+  font-family: var(--font-grotesk);
+  font-weight: 700;
+  font-size: 14.5px;
+  color: var(--faint);
+}
+.railActive .railCompany { color: var(--text); }
+.railDates {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--faint);
+}
+
+/* panel */
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: clamp(22px, 3vw, 30px);
+}
+.role {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--blue);
+}
+.oneLiner {
+  margin: 10px 0 0;
+  font-family: var(--font-grotesk);
+  font-weight: 700;
+  font-size: clamp(18px, 2.2vw, 22px);
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  max-width: 46ch;
+}
+.highlights {
+  margin: 20px 0 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 8px;
+}
+.highlights li {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--text);
+  opacity: 0.88;
+}
+.stack {
+  list-style: none;
+  margin: 20px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.stack li {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  background: var(--bg);
+  padding: 4px 9px;
+  border-radius: 6px;
+}
+
+.builtHere {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+.builtLabel {
+  margin: 0 0 10px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+.builtChips { display: flex; flex-wrap: wrap; gap: 8px; }
+.builtChip {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--blue);
+  background: var(--bg);
+  border: 1px solid var(--blue-dim);
+  border-radius: 999px;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+.builtChip:hover { border-color: var(--blue); }
+
+/* quote */
+.quote {
+  margin: 40px 0 0;
+  padding-left: 18px;
+  border-left: 2px solid var(--line-bright);
+}
+.quote blockquote {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--muted);
+  max-width: 60ch;
+}
+.quote figcaption {
+  margin-top: 8px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--faint);
+}
+
+@media (max-width: 720px) {
+  .layout { grid-template-columns: 1fr; }
+  .rail { flex-direction: row; overflow-x: auto; gap: 4px; }
+  .rail::before { display: none; }
+  .railItem { flex-direction: column; align-items: center; text-align: center; flex-shrink: 0; }
+}

@@ -1,0 +1,58 @@
+.widget {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 13px;
+  border-bottom: 1px solid var(--line);
+  background: var(--raised);
+}
+.bar > span:not(.title) {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--line-bright);
+}
+.title {
+  margin-left: 8px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--muted);
+}
+.body {
+  padding: 14px 16px 16px;
+  display: grid;
+  gap: 8px;
+}
+.line {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--text);
+  opacity: 0;
+  animation: reveal 0.01s var(--delay, 0s) forwards;
+}
+@keyframes reveal {
+  to { opacity: 1; }
+}
+.cursor {
+  display: inline-block;
+  width: 6px;
+  height: 13px;
+  margin-left: 3px;
+  background: var(--blue);
+  vertical-align: text-bottom;
+  animation: blink 1s step-end infinite;
+}
+@keyframes blink {
+  50% { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .line { opacity: 1; animation: none; }
+  .cursor { animation: none; }
+}

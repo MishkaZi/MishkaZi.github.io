@@ -3,8 +3,10 @@ import Logo from './Logo'
 import styles from './Nav.module.css'
 
 const links = [
+  { href: '#about', label: 'About' },
+  { href: '#skills', label: 'Skills' },
   { href: '#work', label: 'Work' },
-  { href: '#stack', label: 'Stack' },
+  { href: '#experience', label: 'Experience' },
   { href: '#contact', label: 'Contact' },
 ]
 

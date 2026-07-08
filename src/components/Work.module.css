@@ -55,6 +55,85 @@
 }
 .link:hover { text-decoration: underline; }
 
+/* filter bar */
+.filterBar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin: -8px 0 20px;
+}
+.filterStatus {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--muted);
+}
+.clearFilter {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--blue);
+  background: none;
+  border: 1px solid var(--blue-dim);
+  border-radius: 999px;
+  padding: 4px 11px;
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+.clearFilter:hover { border-color: var(--blue); }
+
+/* skill chips + case study toggle */
+.cardFooter {
+  margin-top: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.skillChips { display: flex; flex-wrap: wrap; gap: 6px; }
+.skillChip {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--muted);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 10px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+.skillChip:hover { border-color: var(--line-bright); color: var(--text); }
+.skillChipActive { border-color: var(--blue); color: var(--blue); }
+
+.caseToggle {
+  font-family: var(--font-system);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.caseToggle:hover { color: var(--blue); }
+
+/* case study reveal */
+.reveal {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.3s ease;
+}
+.reveal.open { grid-template-rows: 1fr; }
+.revealInner { overflow: hidden; min-height: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { transition: none; }
+}
+
+/* expanded / dimmed states */
+.expanded { grid-column: 1 / -1; }
+.dimmed { opacity: 0.4; }
+
 /* featured */
 .featured {
   position: relative;
