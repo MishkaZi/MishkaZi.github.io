@@ -141,7 +141,7 @@ export const projects: Project[] = [
     stack: ['Next.js 15', 'React 19', 'BullMQ', 'Redis', 'Groq', 'MongoDB'],
     links: [],
     skills: ['ai', 'backend'],
-    role: 'Built at Hitsearch',
+    role: 'Personal project',
     caseStudy: {
       problem:
         'Manually writing and designing affiliate posts for multiple platforms does not scale past a handful of products a day.',

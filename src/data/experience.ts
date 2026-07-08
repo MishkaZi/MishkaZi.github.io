@@ -23,9 +23,8 @@ export const roles: Role[] = [
       'Built an AI content-creation tool over Claude and OpenAI on a clean, domain-driven backend.',
       'Designed and run a reusable WordPress theme powering multiple branded client SEO sites from one codebase.',
       'Shipped a World Cup 2026 plugin that auto-generates hundreds of SEO-structured pages from live sports data.',
-      'Built a queue-driven affiliate content pipeline: AI-generated copy, composed images, multi-platform output.',
     ],
-    projectIds: ['seo-blog-platform', 'ai-content-creator', 'affiliate-pipeline'],
+    projectIds: ['seo-blog-platform', 'ai-content-creator'],
     stack: ['PHP', 'WordPress', 'Next.js', 'Node.js', 'TypeScript', 'MongoDB'],
   },
   {
