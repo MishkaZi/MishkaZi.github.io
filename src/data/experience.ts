@@ -17,9 +17,9 @@ export const roles: Role[] = [
     title: 'Lead Full-Stack Developer',
     start: 'Feb 2024',
     end: null,
-    oneLiner: 'The only developer and engineer here - every server, website, and complex system is mine, end to end.',
+    oneLiner: 'End-to-end technical ownership: architecture, infrastructure, and every production system, from AI tooling to the servers underneath.',
     highlights: [
-      'Sole developer and engineer on the team - own every server, website, and complex system running here.',
+      'Architect and run the company\'s entire technical infrastructure - servers, deployments, and every production system.',
       'Built an AI content-creation tool over Claude and OpenAI on a clean, domain-driven backend.',
       'Designed and run a reusable WordPress theme powering multiple branded client SEO sites from one codebase.',
       'Shipped a World Cup 2026 plugin that auto-generates hundreds of SEO-structured pages from live sports data.',

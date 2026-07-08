@@ -83,7 +83,7 @@ export const projects: Project[] = [
       'A Node.js bot built on the Twitter streaming API: custom stream rules narrow a live tweet firehose to stock-related content, a custom repost filter strips out duplicates, and matches are emailed and retweeted automatically, unattended.',
     stack: ['Node.js', 'Twitter API', 'Streaming', 'Email'],
     links: [],
-    skills: ['algorithms', 'backend'],
+    skills: ['algorithms'],
     role: 'Personal project',
     caseStudy: {
       problem:

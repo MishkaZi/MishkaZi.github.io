@@ -98,7 +98,7 @@ img { max-width: 100%; display: block; }
 }
 
 .section {
-  padding-block: clamp(48px, 7vw, 84px);
+  padding-block: clamp(36px, 5vw, 60px);
 }
 
 .section-head {
@@ -106,7 +106,7 @@ img { max-width: 100%; display: block; }
   align-items: baseline;
   gap: 16px;
   flex-wrap: wrap;
-  margin-bottom: clamp(24px, 3.2vw, 36px);
+  margin-bottom: clamp(20px, 2.4vw, 28px);
 }
 .section-head h2 {
   font-family: var(--font-grotesk);
