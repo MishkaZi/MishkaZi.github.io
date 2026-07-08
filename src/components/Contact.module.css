@@ -2,8 +2,12 @@
   scroll-margin-top: 72px;
   border-top: 1px solid var(--line);
   text-align: center;
+  min-height: min(560px, 64vh);
+  display: flex;
+  align-items: center;
 }
 .inner {
+  width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
