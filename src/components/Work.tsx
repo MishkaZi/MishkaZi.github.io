@@ -78,7 +78,6 @@ interface CardProps {
   onSelectSkill: (id: SkillId) => void
   expanded: boolean
   onToggleProject: (id: string) => void
-  dimmed?: boolean
 }
 
 function ProjectBody({ p, activeSkill, onSelectSkill, expanded, onToggleProject }: CardProps) {
@@ -119,10 +118,10 @@ function ProjectBody({ p, activeSkill, onSelectSkill, expanded, onToggleProject 
 }
 
 function FeaturedCard(props: CardProps) {
-  const { p, expanded, dimmed } = props
+  const { p, expanded } = props
   return (
     <article
-      className={`${styles.featured} ${expanded ? styles.expanded : ''} ${dimmed ? styles.dimmed : ''}`}
+      className={`${styles.featured} ${expanded ? styles.expanded : ''}`}
       id={p.id}
     >
       <div className={styles.featuredHead}>
@@ -197,14 +196,13 @@ export default function Work({
           )}
         </div>
 
-        {featured && (
+        {featured && matches(featured) && (
           <FeaturedCard
             p={featured}
             activeSkill={activeSkill}
             onSelectSkill={onSelectSkill}
             expanded={openProject === featured.id}
             onToggleProject={onToggleProject}
-            dimmed={!matches(featured)}
           />
         )}
 

@@ -130,9 +130,8 @@
   .reveal { transition: none; }
 }
 
-/* expanded / dimmed states */
+/* expanded state */
 .expanded { grid-column: 1 / -1; }
-.dimmed { opacity: 0.4; }
 
 /* featured */
 .featured {
