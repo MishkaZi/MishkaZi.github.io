@@ -119,3 +119,14 @@ img { max-width: 100%; display: block; }
   font-size: 13px;
   color: var(--faint);
 }
+
+/* the logo's terminal cursor blinks like the hero widget's */
+.logo-cursor {
+  animation: logo-blink 1.1s steps(1) infinite;
+}
+@keyframes logo-blink {
+  50% { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .logo-cursor { animation: none; }
+}

@@ -1,9 +1,10 @@
 /**
- * Uptime M - the mikezino.com mark.
- * A grotesk "M" in the site's blue->violet gradient, capped with a green "live"
- * node: the same signal that runs through the hero's `live` tags and coverage bars.
- * Drawn in a 32px coordinate space so it stays crisp from the header down to a
- * 16px favicon. The same geometry is rasterized into /public/favicon.
+ * Prompt M - the mikezino.com mark.
+ * A terminal chip: dark ground with a gradient keyline, an "M" typed in the
+ * site's blue->violet gradient, and a green block cursor waiting after it -
+ * the same cursor that blinks in the hero's TerminalWidget. Drawn in a 32px
+ * coordinate space so it stays crisp from the header down to a 16px favicon.
+ * The same geometry is rasterized into /public/favicon (see the favicon set).
  */
 export default function Logo({ size = 28, title }: { size?: number; title?: string }) {
   return (
@@ -23,16 +24,25 @@ export default function Logo({ size = 28, title }: { size?: number; title?: stri
           <stop offset="1" stopColor="#8f6bff" />
         </linearGradient>
       </defs>
-      <rect width="32" height="32" rx="8.5" fill="url(#mzMark)" />
+      <rect
+        x="0.9"
+        y="0.9"
+        width="30.2"
+        height="30.2"
+        rx="8"
+        fill="#10161f"
+        stroke="url(#mzMark)"
+        strokeWidth="1.8"
+      />
       <path
-        d="M7 23 V11 L15 18 L23 11 V23"
+        d="M6.5 22.5 V9.5 L13 16 L19.5 9.5 V22.5"
         fill="none"
-        stroke="#fff"
-        strokeWidth="3.4"
+        stroke="url(#mzMark)"
+        strokeWidth="3.2"
         strokeLinejoin="miter"
         strokeLinecap="round"
       />
-      <circle cx="25.5" cy="7" r="3.4" fill="#3fb950" stroke="#0d1117" strokeWidth="1.5" />
+      <rect className="logo-cursor" x="23" y="16.3" width="4.2" height="6.2" rx="0.9" fill="#3fb950" />
     </svg>
   )
 }
