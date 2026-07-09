@@ -144,26 +144,6 @@
 }
 .builtChip:hover { border-color: var(--blue); }
 
-/* quote */
-.quote {
-  margin: 40px 0 0;
-  padding-left: 18px;
-  border-left: 2px solid var(--line-bright);
-}
-.quote blockquote {
-  margin: 0;
-  font-size: 14px;
-  line-height: 1.6;
-  color: var(--muted);
-  max-width: 60ch;
-}
-.quote figcaption {
-  margin-top: 8px;
-  font-family: var(--font-mono);
-  font-size: 12px;
-  color: var(--faint);
-}
-
 @media (max-width: 720px) {
   .layout { grid-template-columns: 1fr; }
   .rail { flex-direction: row; overflow-x: auto; gap: 4px; }

@@ -77,14 +77,6 @@ export default function Experience({ onShowProject }: { onShowProject: (id: stri
             )}
           </div>
         </div>
-
-        <figure className={styles.quote}>
-          <blockquote>
-            "Gets the job done no matter the obstacles… progressed far beyond the course
-            content independently. An asset in every workspace."
-          </blockquote>
-          <figcaption>- Simon Key, instructor, John Bryce</figcaption>
-        </figure>
       </div>
     </section>
   )
