@@ -6,7 +6,7 @@ export default function Footer() {
       <div className={`container ${styles.inner}`}>
         <span className={styles.brand}>Michael Zinoviev</span>
         <span className={styles.meta}>
-          © {new Date().getFullYear()} · Built with React &amp; Vite · Tirat Carmel, Israel
+          © {__BUILD_YEAR__} · Built with React &amp; Vite · Tirat Carmel, Israel
         </span>
       </div>
     </footer>

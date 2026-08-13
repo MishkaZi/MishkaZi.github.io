@@ -13,7 +13,7 @@ const statusText: Record<ProjectStatus, string> = {
 
 function StatusBadge({ status }: { status: ProjectStatus }) {
   return (
-    <span className={`${styles.badge} ${styles[status]}`}>
+    <span className={[styles.badge, styles[status]].filter(Boolean).join(' ')}>
       {status === 'live' && <i className={styles.dot} aria-hidden="true" />}
       {statusText[status]}
     </span>
