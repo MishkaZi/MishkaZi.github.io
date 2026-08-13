@@ -8,3 +8,4 @@ dist-ssr
 
 # private / local-only material — never commit to the public repo
 docs/_linkedin-export.html
+.wrangler
