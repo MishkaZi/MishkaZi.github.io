@@ -7,10 +7,12 @@
  * it without a mismatch.
  */
 import { readFile, writeFile, rm } from 'node:fs/promises'
-import { pathToFileURL } from 'node:url'
-import { resolve } from 'node:path'
+import { pathToFileURL, fileURLToPath } from 'node:url'
+import { resolve, dirname } from 'node:path'
 
-const root = resolve(import.meta.dirname, '..')
+// Deliberately not import.meta.dirname: that needs Node >= 20.11, and .nvmrc
+// only pins the major, so a CI builder on an older 20.x would crash here.
+const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const ssrEntry = resolve(root, 'dist-ssr/entry-server.js')
 const htmlPath = resolve(root, 'dist/index.html')
 const PLACEHOLDER = '<div id="root"></div>'

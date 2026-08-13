@@ -1,5 +1,0 @@
-# Collapse the four crawlable variants of the homepage onto one canonical URL.
-# Note: Cloudflare terminates http:// before the Worker runs, so the http -> https
-# half of this is handled by the zone's "Always Use HTTPS" setting, not here.
-https://www.mikezino.com/* https://mikezino.com/:splat 301
-http://www.mikezino.com/* https://mikezino.com/:splat 301
