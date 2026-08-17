@@ -1,4 +1,6 @@
 .widget {
+  display: flex;
+  flex-direction: column;
   background: var(--bg);
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -25,9 +27,11 @@
   color: var(--muted);
 }
 .body {
+  flex: 1;
   padding: 14px 16px 16px;
   display: grid;
   gap: 8px;
+  align-content: start;
 }
 .line {
   margin: 0;

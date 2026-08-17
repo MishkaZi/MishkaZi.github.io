@@ -1,4 +1,6 @@
 .widget {
+  display: flex;
+  flex-direction: column;
   background: var(--bg);
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -6,6 +8,7 @@
 }
 .track {
   position: relative;
+  flex: 1;
   display: flex;
   justify-content: space-between;
   align-items: center;

@@ -3,7 +3,7 @@
 .grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  align-items: start;
+  grid-auto-rows: 1fr;
   gap: 16px;
 }
 
@@ -38,6 +38,7 @@
   border-radius: 8px;
 }
 
-@media (max-width: 780px) {
-  .grid { grid-template-columns: 1fr; }
+@media (max-width: 860px) {
+  /* stacked: let each card be its own height instead of matching the tallest */
+  .grid { grid-template-columns: 1fr; grid-auto-rows: auto; }
 }
